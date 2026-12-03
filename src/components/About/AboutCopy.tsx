@@ -7,16 +7,12 @@ export default function AboutCopy() {
       <div className="lg:basis-1/2 text-left basis-full order-2 lg:order-1">
         <div className="lg:max-w-[800px] xl:max-w-full ml-auto text-xl/10">
           <p className="text-palegray-500  md:text-2xl/12 border-b-1 border-b-darkgray-500 pb-10 md:mb-5">
-            Seasoned, multi-disciplinary Art Director leading brand and digital
-            work at a Nashville studio with years leading creative direction and
-            brand design for national brands including Tractor Supply Co., Ryman
-            Hospitality Properties, Rite Aid, and Crunchyroll. Directed concept
-            development, design teams, and creative execution across 250+ client
-            websites and campaigns, specializing in employer brand systems and
-            recruitment platforms serving workforces of 50,000+. Experienced
-            leading and mentoring design teams, presenting creative direction to
-            enterprise stakeholders, and building brand systems that remain in
-            service for years after launch.
+            Art Director, graphic designer, and full-stack developer with years
+            of brand and digital work out of Nashville. 250+ websites, web apps,
+            and campaigns shipped for brands like Crunchyroll, Tractor Supply,
+            Ryman Hospitality Properties, and Rite Aid. Directed design teams
+            while working alongside a creative director and partner agencies, so
+            equally comfortable giving direction or taking it.
           </p>
           <h3 className="text-palered-500 text-5xl md:text-6xl font-bigger uppercase">
             Rare design-to-code capability
@@ -28,8 +24,9 @@ export default function AboutCopy() {
             chimera combing a designer's eye with full-stack development.
           </p>
           <p className="text-palegray-500  md:text-2xl/12 border-b-1 border-b-darkgray-500 pb-10 md:mb-5">
-            When I'm not designing and coding, I enjoy reading scifi novels,
-            playing competitive fighting games, and watching horror movies.
+            When I'm not designing and coding, I love jumping into Warhammer 40k
+            novels. I am an avid fighting game player and competitor and have
+            competed across the US for over 10 years.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-start pb-10">
             <a
