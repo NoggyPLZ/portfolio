@@ -11,7 +11,7 @@ export default function Work() {
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
         <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Art Director
+          Art Director, Full-Stack Developer
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -61,7 +61,7 @@ export default function Work() {
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
         <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Art Director
+          Art Director, Front-End Developer
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -132,7 +132,7 @@ export default function Work() {
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
         <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Senior Web Designer
+          Senior Web Designer, Front-End Developer
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -178,7 +178,7 @@ export default function Work() {
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
         <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Web Designer
+          Web Designer, Front-End Developer
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
