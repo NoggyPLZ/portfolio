@@ -26,7 +26,7 @@ export default function FooterLine() {
         },
       });
     },
-    { scope: containerRef }
+    { scope: containerRef },
   );
 
   return (
@@ -34,12 +34,12 @@ export default function FooterLine() {
       ref={containerRef}
       className="px-8 pt-16 pb-1 flex flex-col text-palegray-500 gap-8"
     >
-      <h1
+      <p
         ref={questionRef}
         className=" uppercase font-bigger 2xl:text-[14rem]/50 xl:text-[12rem]/40 md:text-[12rem]/40 text-[5.5rem]/19 "
       >
         Ready to solve some <span className="text-palered-500">problems</span>?
-      </h1>
+      </p>
     </div>
   );
 }
