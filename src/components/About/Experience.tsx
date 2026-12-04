@@ -25,15 +25,15 @@ export default function Experience() {
             trigger: container.current,
             toggleActions: "restart none none none",
           },
-        }
+        },
       );
     },
-    { scope: container }
+    { scope: container },
   );
   return (
     <div className="bg-palegray-500 ">
       <div
-        className="flex lg:flex-row flex-col gap-8 p-8 border-t-30 border-b-darkgray-500 border-t-palegray-500"
+        className="flex xl:flex-row flex-col gap-8 p-8 border-t-30 border-b-darkgray-500 border-t-palegray-500"
         ref={container}
       >
         <h1
@@ -43,7 +43,7 @@ export default function Experience() {
           EXPERIENCE
         </h1>
 
-        <div className="flex-col flex pb-10 grow lg:pt-50 gap-5">
+        <div className="flex-col flex pb-10 grow xl:pt-50 gap-5">
           <Work />
           <Awards />
           <Education />

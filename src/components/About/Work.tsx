@@ -10,8 +10,10 @@ export default function Work() {
           Brett Hicks Design
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
-        <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Art Director, Full-Stack Developer
+        <p className="flex gap-2 lg:flex-col lg:self-center-safe text-xl font-black whitespace-nowrap">
+          <p>Art Director</p>
+          <p className="text-palered-500 lg:hidden">+</p>
+          <p>Full-Stack Developer</p>
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -60,8 +62,10 @@ export default function Work() {
           BlueTractor Digital Design Co.
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
-        <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Art Director, Front-End Developer
+        <p className="flex gap-2 lg:flex-col lg:self-center-safe text-xl font-black whitespace-nowrap">
+          <p>Art Director</p>
+          <p className="text-palered-500 lg:hidden">+</p>
+          <p>Front-End Developer</p>
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -131,8 +135,10 @@ export default function Work() {
           BlueTractor Digital Design Co.
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
-        <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Senior Web Designer, Front-End Developer
+        <p className="flex gap-2 lg:flex-col lg:self-center-safe text-xl font-black whitespace-nowrap">
+          <p>Senior Web Designer</p>
+          <p className="text-palered-500 lg:hidden">+</p>
+          <p>Front-End Developer</p>
         </p>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
@@ -177,9 +183,11 @@ export default function Work() {
           BlueTractor Digital Design Co.
         </p>
         <div className="grow w-full h-[1px] bg-palered-500 self-end lg:self-center-safe"></div>
-        <p className="lg:self-center-safe text-xl font-black whitespace-nowrap">
-          Web Designer, Front-End Developer
-        </p>
+        <div className="flex gap-2 lg:flex-col lg:self-center-safe text-xl font-black whitespace-nowrap">
+          <p>Web Designer</p>
+          <p className="text-palered-500 lg:hidden">+</p>
+          <p>Front-End Developer</p>
+        </div>
       </div>
       <ul className="list-disc pl-4 flex flex-col gap-2 pt-2">
         <li>
