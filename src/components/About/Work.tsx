@@ -1,10 +1,10 @@
 export default function Work() {
   return (
     <div className="">
-      <h2 className="text-darkgray-500 text-4xl font-bigger uppercase">Work</h2>
-      <h3 className="text-palered-500 text-7xl md:text-8xl font-bigger">
+      <h3 className="text-darkgray-500 text-4xl font-bigger uppercase">Work</h3>
+      <h4 className="text-palered-500 text-7xl md:text-8xl font-bigger">
         2025 - PRESENT
-      </h3>
+      </h4>
       <div className="flex flex-col lg:flex-row gap-1 lg:gap-2 text-darkgray-500">
         <p className="font-bold lg:text-left lg:self-center-safe text-2xl whitespace-nowrap">
           Brett Hicks Design
@@ -54,9 +54,9 @@ export default function Work() {
           original artwork and human authorship stayed non-negotiable.
         </li>
       </ul>
-      <h3 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
+      <h4 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
         2015 - 2025
-      </h3>
+      </h4>
       <div className="flex flex-col lg:flex-row gap-1 lg:gap-2 text-darkgray-500">
         <p className="font-bold lg:text-left lg:self-center-safe text-2xl whitespace-nowrap">
           BlueTractor Digital Design Co.
@@ -127,9 +127,9 @@ export default function Work() {
           collaboration and communication with Full-Stack Developers.
         </li>
       </ul>
-      <h3 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
+      <h4 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
         2013 - 2015
-      </h3>
+      </h4>
       <div className="flex flex-col lg:flex-row gap-1 lg:gap-2 text-darkgray-500">
         <p className="font-bold lg:text-left lg:self-center-safe text-2xl whitespace-nowrap">
           BlueTractor Digital Design Co.
@@ -175,9 +175,9 @@ export default function Work() {
           staying on track to meet every deadline.
         </li>
       </ul>
-      <h3 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
+      <h4 className="text-palered-500 pt-10 text-7xl md:text-8xl font-bigger">
         2010 - 2013
-      </h3>
+      </h4>
       <div className="flex flex-col lg:flex-row gap-1 lg:gap-2 text-darkgray-500">
         <p className="font-bold lg:text-left lg:self-center-safe text-2xl whitespace-nowrap">
           BlueTractor Digital Design Co.

@@ -17,35 +17,35 @@ export default function About() {
       tl.fromTo(
         helloText.current,
         { y: 50, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.5 }
+        { y: 0, opacity: 1, duration: 0.5 },
       ).fromTo(
         nameText.current,
         { y: 50, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.2 }
+        { y: 0, opacity: 1, duration: 0.2 },
       );
     },
-    { scope: textContainer }
+    { scope: textContainer },
   );
 
   return (
     <>
       <div ref={textContainer}>
         <div className="px-8 pt-30 md:pt-40 bg-palered-500">
-          <h3
+          <span
             className="text-white font-bigger uppercase text-[8vw] md:text-[5vw] 2xl:text-[4vw] pb-1 md:pb-0 -mb-[0.2em] leading-none"
             ref={helloText}
           >
             Hello, my name is
-          </h3>
+          </span>
         </div>
         <div className="bg-palered-500 px-8 pt-2 pb-5">
           <div className="flex items-center">
-            <h2
+            <h1
               className="text-[22vw]/[19vw] md:text-[15vw] font-bigger text-white -mb-[0.2em] md:leading-none"
               ref={nameText}
             >
               BRETT HICKS
-            </h2>
+            </h1>
           </div>
         </div>
       </div>

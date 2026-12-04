@@ -36,12 +36,12 @@ export default function Experience() {
         className="flex xl:flex-row flex-col gap-8 p-8 border-t-30 border-b-darkgray-500 border-t-palegray-500"
         ref={container}
       >
-        <h1
+        <h2
           className="font-bigger text-8xl/24 md:text-9xl/27 2xl:text-[13rem]/[10.5rem] 2xl:pt-6 text-palered-500"
           ref={expText}
         >
           EXPERIENCE
-        </h1>
+        </h2>
 
         <div className="flex-col flex pb-10 grow xl:pt-50 gap-5">
           <Work />
